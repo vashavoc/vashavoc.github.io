@@ -8,8 +8,8 @@ class HardwareTests(unittest.TestCase):
         for name in ('index.html', 'preview.html'):
             with self.subTest(page=name):
                 text = (ROOT / name).read_text()
-                self.assertIn('<dt>Controller</dt><dd>Scuf Omega PS5 Controller</dd>', text)
-                self.assertIn('<dt>Audio Interface</dt><dd>GoXLR</dd>', text)
+                self.assertIn('<dt>Controllers</dt><dd>Scuf Omega PS5 Controller, ASUS ROG Raikiri II</dd>', text)
+                self.assertIn('<dt>Audio Interface</dt><dd>Elgato Wave XLR Pro</dd>', text)
                 self.assertIn('<dt>Other gear</dt><dd>Elgato Stream Deck+</dd>', text)
                 self.assertNotIn('Beacn', text)
                 self.assertNotIn('Flydigi Apex 5', text)
